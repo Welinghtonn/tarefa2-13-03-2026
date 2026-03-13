@@ -1,0 +1,5 @@
+com\example\alunos\AlunosApplication.class
+com\example\alunos\service\AlunoService.class
+com\example\alunos\controller\AlunoController.class
+com\example\alunos\model\Aluno.class
+com\example\alunos\repository\AlunoRepository.class
